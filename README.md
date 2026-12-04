@@ -16,5 +16,4 @@ I am currently building real-world data engineering projects to master the Medal
 - **[E-Commerce Medallion Architecture](link-to-project)**: Ingesting JSON APIs, flattening arrays, and deduplicating data using PySpark.
 
 ### 📫 Connect with me
-- LinkedIn: [Your LinkedIn URL]
 - Email: syazalli1995@gmail.com
