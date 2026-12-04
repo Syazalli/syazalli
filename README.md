@@ -1,6 +1,6 @@
 # Hi there, I'm Syazalli! 👋
 
-I am an IT Support Analyst transitioning into **Data Engineering**, specializing in the Azure ecosystem. I build scalable ETL/ELT pipelines, automate data workflows, and ensure data quality.
+I am an Site Reliability Engineer transitioning into **Data Engineering**, specializing in the Azure ecosystem. I build scalable ETL/ELT pipelines, automate data workflows, and ensure data quality.
 
 ### 🛠️ Tech Stack
 - **Cloud:** Azure (Databricks, Data Factory, Synapse)
